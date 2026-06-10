@@ -1,3 +1,5 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/zsPfuN_m)
+[![Open in Visual Studio Code](https://classroom.github.com/assets/open-in-vscode-2e0aaae1b6195c2367325f4f02e2d04e9abb55f0b24a779b69b11b9e10269abc.svg)](https://classroom.github.com/online_ide?assignment_repo_id=23817846&assignment_repo_type=AssignmentRepo)
 🧩 Tarea 4 – Funciones y Análisis Ambiental con Pandas  
 🌿 Universidad de Cundinamarca  
 
@@ -10,7 +12,7 @@ Desarrollar funciones en Python aplicadas al análisis de información ambiental
 
 ## 👥 Roles y Retos
 
-### 🧩 Reto 1 – Analista de temperatura y humedad
+### 🧩 Reto 1 – Analista de temperatura y humedad  (Valentina Saavedra)
 **Objetivo:** Identificar patrones térmicos y de humedad que afectan la biomasa.
 
 **Tareas:**
@@ -23,7 +25,7 @@ Desarrollar funciones en Python aplicadas al análisis de información ambiental
 
 ---
 
-### 🌞 Reto 2 – Analista de luz
+### 🌞 Reto 2 – Analista de luz (Kelly Fonseca)
 **Objetivo:** Evaluar la relación entre la cantidad de luz y la productividad (biomasa).
 
 **Tareas:**
@@ -36,7 +38,7 @@ Desarrollar funciones en Python aplicadas al análisis de información ambiental
 
 ---
 
-### 🌿 Reto 3 – Analista de biomasa
+### 🌿 Reto 3 – Analista de biomasa (Valentina Saavedra)
 **Objetivo:** Clasificar los ecosistemas según su productividad y asociar variables ambientales.
 
 **Tareas:**
@@ -49,7 +51,7 @@ Desarrollar funciones en Python aplicadas al análisis de información ambiental
 
 ---
 
-### 🌱 Reto 4 – Integrador del grupo
+### 🌱 Reto 4 – Integrador del grupo (Santiago Benavides)
 **Objetivo:** Combinar los resultados de los tres compañeros y crear un resumen final.
 
 **Tareas:**
